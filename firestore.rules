@@ -1,0 +1,55 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function hasEmail() {
+      return signedIn() && request.auth.token.email != null;
+    }
+
+    function ownsInviteData(data) {
+      return signedIn()
+        && (
+          data.ownerKey == request.auth.uid
+          || (hasEmail() && data.ownerEmail == request.auth.token.email)
+          || (hasEmail() && data.ownerKey == request.auth.token.email)
+        );
+    }
+
+    function keepsInviteOwner() {
+      return request.resource.data.ownerKey == resource.data.ownerKey;
+    }
+
+    function ownsExistingInvite() {
+      return signedIn()
+        && ownsInviteData(resource.data)
+        && keepsInviteOwner();
+    }
+
+    function ownsNewInvite() {
+      return signedIn()
+        && request.resource.data.ownerKey == request.auth.uid;
+    }
+
+    function publicRsvpUpdateOnly() {
+      return request.resource.data.diff(resource.data).affectedKeys()
+        .hasOnly(['guests', 'responseLocks', 'updatedAt']);
+    }
+
+    match /users/{userId} {
+      allow read, create, update: if signedIn() && userId == request.auth.uid;
+      allow delete: if false;
+    }
+
+    match /invites/{inviteId} {
+      allow get: if true;
+      allow list: if ownsInviteData(resource.data);
+      allow create: if ownsNewInvite();
+      allow update: if ownsExistingInvite() || publicRsvpUpdateOnly();
+      allow delete: if ownsInviteData(resource.data);
+    }
+  }
+}

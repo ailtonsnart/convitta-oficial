@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convite Digital</title>
+  <meta name="description" content="Voce recebeu um convite digital. Visualize e confirme sua presenca.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="invite.css">
+</head>
+<body class="invite-page">
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+  <div class="grain"></div>
+
+  <header class="inv-header">
+    <a href="index.html" class="inv-header-logo">
+      <span class="nav-logo-gem">✦</span>
+      <span>Convite Digital</span>
+    </a>
+  </header>
+
+  <div class="inv-page-loading" id="pageLoading">
+    <div class="inv-page-ring"></div>
+    <p>Carregando convite...</p>
+  </div>
+
+  <div class="inv-page-error" id="pageError">
+    <div class="inv-page-error-icon">💌</div>
+    <h2>Convite nao encontrado</h2>
+    <p>Este link pode ter expirado ou foi digitado incorretamente.</p>
+    <a href="index.html" class="btn-ghost">Criar meu convite</a>
+  </div>
+
+  <main class="inv-page-main" id="pageMain">
+    <div class="inv-page-shell">
+      <div class="inv-page-urlbar" id="invPageUrlBar">convitedigital.app/invite.html?id=---</div>
+
+      <div class="inv-page-card" id="invPageCard">
+        <div class="inv-page-shimmer" id="invPageShimmer"></div>
+        <div class="inv-page-particles" id="invPageParticles"></div>
+        <div class="inv-corner tl" id="invCTL"></div>
+        <div class="inv-corner tr" id="invCTR"></div>
+        <div class="inv-corner bl" id="invCBL"></div>
+        <div class="inv-corner br" id="invCBR"></div>
+        <div class="inv-page-content" id="invPageContent"></div>
+      </div>
+
+      <div class="guest-rsvp-box inv-rsvp-box" id="rsvpBox">
+        <h4 class="rsvp-title">Voce foi convidado! 🎉</h4>
+        <p class="rsvp-sub">Aqui o convidado pode apenas visualizar, aceitar ou recusar este convite.</p>
+        <input class="rsvp-input" type="text" id="guestNameInput" placeholder="Seu nome completo" autocomplete="name">
+        <p class="rsvp-error inv-rsvp-field-error" id="nameError"></p>
+        <div class="rsvp-btns inv-rsvp-btns">
+          <button class="rsvp-accept inv-rsvp-accept" id="acceptBtn" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Confirmar presenca
+          </button>
+          <button class="rsvp-decline inv-rsvp-decline" id="declineBtn" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            Nao poderei ir
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="inv-response" id="respAccept">
+      <div class="inv-response-icon">🥂</div>
+      <h3 class="inv-response-title">Presenca confirmada!</h3>
+      <p class="inv-response-msg">Oba, <strong id="acceptNameEl"></strong>! Sua presenca foi registrada. Mal podemos esperar para celebrar com voce!</p>
+    </div>
+
+    <div class="inv-response" id="respDecline">
+      <div class="inv-response-icon">💌</div>
+      <h3 class="inv-response-title">Resposta registrada</h3>
+      <p class="inv-response-msg">Tudo bem, <strong id="declineNameEl"></strong>. O anfitriao foi avisado. Esperamos te ver em outra oportunidade!</p>
+    </div>
+  </main>
+
+  <footer class="inv-page-footer">
+    <p>Feito com <a href="index.html">Convite Digital</a> ✦</p>
+  </footer>
+
+  <script type="module" src="invite.js"></script>
+</body>
+</html>

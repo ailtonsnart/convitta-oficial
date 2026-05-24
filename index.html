@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convite Digital - Crie e compartilhe seu convite</title>
+  <meta name="description" content="Monte convites digitais elegantes, escolha entre modelos padrão e premium e compartilhe seu evento com um link simples.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Jost:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+  <div class="grain"></div>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="nav-logo-gem">✦</span>
+        <span class="nav-logo-text">Convite Digital</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#como-funciona" class="nav-link">Como funciona</a>
+        <a href="#eventos" class="nav-link">Eventos</a>
+        <a href="#meus-convites" class="nav-link">Meus convites</a>
+        <a href="#precos" class="nav-link">Preços</a>
+      </div>
+
+      <div class="nav-actions">
+        <div class="nav-guest" id="navGuest">
+          <button class="btn-ghost" id="navLoginBtn">Entrar</button>
+          <button class="btn-gold" id="navRegisterBtn">Criar conta</button>
+        </div>
+
+        <div class="nav-user" id="navUser">
+          <div class="nav-avatar" id="navAvatar"></div>
+          <span class="nav-user-name" id="navUserName"></span>
+          <button class="btn-ghost nav-logout" id="navLogoutBtn">Sair</button>
+        </div>
+      </div>
+
+      <button class="nav-mobile-toggle" id="mobileToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#como-funciona" class="mobile-link">Como funciona</a>
+    <a href="#eventos" class="mobile-link">Eventos</a>
+    <a href="#meus-convites" class="mobile-link">Meus convites</a>
+    <a href="#precos" class="mobile-link">Preços</a>
+    <a href="#criar" class="btn-gold" style="text-align:center;margin-top:1rem">Criar convite</a>
+  </div>
+
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-lines"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-badge" data-reveal>
+        <span class="hero-badge-dot"></span>
+        Modelos elegantes e editáveis
+      </div>
+
+      <h1 class="hero-title" data-reveal data-delay="100">
+        Convites que<br>
+        <em>emocionam</em><br>
+        <span class="hero-title-outline">antes do evento</span>
+      </h1>
+
+      <p class="hero-subtitle" data-reveal data-delay="200">
+        Preencha os dados do seu evento, escolha um modelo padrão ou premium e monte um convite pronto para compartilhar.
+        Seus convidados podem visualizar, aceitar ou recusar presença em um link simples.
+      </p>
+
+      <div class="hero-actions" data-reveal data-delay="300">
+        <a href="#criar" class="btn-gold btn-large">
+          <span>✦</span> Criar meu convite
+        </a>
+        <a href="#como-funciona" class="btn-ghost btn-large">Ver como funciona</a>
+      </div>
+
+      <div class="hero-stats" data-reveal data-delay="400">
+        <div class="hero-stat">
+          <span class="hero-stat-num">12k+</span>
+          <span class="hero-stat-label">Convites criados</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">98%</span>
+          <span class="hero-stat-label">Satisfação</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">30s</span>
+          <span class="hero-stat-label">Para criar</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-card-wrap" data-reveal data-delay="200">
+      <div class="hero-card">
+        <div class="hero-card-shimmer"></div>
+        <div class="hero-card-particles" id="heroParticles"></div>
+        <div class="hero-card-corner tl"></div>
+        <div class="hero-card-corner tr"></div>
+        <div class="hero-card-corner bl"></div>
+        <div class="hero-card-corner br"></div>
+        <div class="hero-card-content">
+          <p class="hc-eyebrow">Celebre com quem importa</p>
+          <h3 class="hc-title">Ana & Carlos</h3>
+          <p class="hc-sub">um convite criado do seu jeito</p>
+          <div class="hc-divider"></div>
+          <p class="hc-body">Escolha o tipo de evento, selecione um modelo padrão ou premium e compartilhe um convite elegante com informações objetivas e RSVP simples.</p>
+          <div class="hc-details">
+            <span class="hc-det">📅 14 de junho de 2026</span>
+            <span class="hc-det">🕖 19h00</span>
+            <span class="hc-det">📍 Espaço Villa Rosa, São Paulo</span>
+          </div>
+          <p class="hc-host">Organização: Família Mendes & Família Oliveira</p>
+        </div>
+      </div>
+      <div class="hero-card-glow"></div>
+    </div>
+  </section>
+
+  <section class="section how" id="como-funciona">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Simples assim</span>
+        <h2 class="section-title">Três passos para um<br><em>convite pronto</em></h2>
+      </div>
+
+      <div class="steps">
+        <div class="step" data-reveal data-delay="0">
+          <div class="step-num">01</div>
+          <div class="step-icon">✦</div>
+          <h3 class="step-title">Preencha os dados</h3>
+          <p class="step-desc">Informe o tipo de evento, nome, data, horário, local e quaisquer detalhes que devam aparecer no convite.</p>
+        </div>
+
+        <div class="step-arrow" data-reveal data-delay="100">→</div>
+
+        <div class="step" data-reveal data-delay="150">
+          <div class="step-num">02</div>
+          <div class="step-icon">◈</div>
+          <h3 class="step-title">Escolha o modelo</h3>
+          <p class="step-desc">Use um modelo padrão gratuito ou selecione um template premium mais elegante para destacar ainda mais o visual do convite.</p>
+        </div>
+
+        <div class="step-arrow" data-reveal data-delay="250">→</div>
+
+        <div class="step" data-reveal data-delay="300">
+          <div class="step-num">03</div>
+          <div class="step-icon">◇</div>
+          <h3 class="step-title">Compartilhe e acompanhe</h3>
+          <p class="step-desc">Envie o link pelo WhatsApp. O convidado visualiza, aceita ou recusa o convite, e você acompanha as respostas no painel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section events" id="eventos">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Tipos de evento</span>
+        <h2 class="section-title">Para cada celebração,<br><em>um convite único</em></h2>
+      </div>
+
+      <div class="events-grid">
+        <div class="event-card event-wed" data-reveal data-delay="0">
+          <div class="event-card-inner">
+            <div class="event-particles" data-color="champagne"></div>
+            <span class="event-emoji">💍</span>
+            <h3 class="event-title">Casamento</h3>
+            <p class="event-desc">Composições elegantes para cerimônias, recepções e mini weddings.</p>
+            <span class="event-tag">Popular</span>
+          </div>
+        </div>
+
+        <div class="event-card event-bday" data-reveal data-delay="80">
+          <div class="event-card-inner">
+            <div class="event-particles" data-color="ruby"></div>
+            <span class="event-emoji">🎂</span>
+            <h3 class="event-title">Aniversário</h3>
+            <p class="event-desc">Modelos versáteis para festas infantis, adultos e comemorações especiais.</p>
+          </div>
+        </div>
+
+        <div class="event-card event-cha" data-reveal data-delay="160">
+          <div class="event-card-inner">
+            <div class="event-particles" data-color="garden"></div>
+            <span class="event-emoji">👶</span>
+            <h3 class="event-title">Chá Revelação</h3>
+            <p class="event-desc">Um visual delicado para anunciar cada detalhe do encontro com simplicidade.</p>
+          </div>
+        </div>
+
+        <div class="event-card event-grad" data-reveal data-delay="240">
+          <div class="event-card-inner">
+            <div class="event-particles" data-color="sapphire"></div>
+            <span class="event-emoji">🎓</span>
+            <h3 class="event-title">Formatura</h3>
+            <p class="event-desc">Convites com presença marcante para colações, jantares e comemorações.</p>
+          </div>
+        </div>
+
+        <div class="event-card event-corp" data-reveal data-delay="320">
+          <div class="event-card-inner">
+            <div class="event-particles" data-color="midnight"></div>
+            <span class="event-emoji">💼</span>
+            <h3 class="event-title">Corporativo</h3>
+            <p class="event-desc">Ideal para lançamentos, confraternizações, workshops e eventos de marca.</p>
+          </div>
+        </div>
+
+        <div class="event-card event-baby" data-reveal data-delay="400">
+          <div class="event-card-inner">
+            <div class="event-particles" data-color="garden"></div>
+            <span class="event-emoji">🍼</span>
+            <h3 class="event-title">Chá de Bebê</h3>
+            <p class="event-desc">Uma apresentação suave para encontros intimistas e celebrações em família.</p>
+          </div>
+        </div>
+
+        <div class="event-card event-relig" data-reveal data-delay="480">
+          <div class="event-card-inner">
+            <div class="event-particles" data-color="champagne"></div>
+            <span class="event-emoji">✨</span>
+            <h3 class="event-title">Cerimônia</h3>
+            <p class="event-desc">Batizados, bodas e encontros religiosos com visual sereno e refinado.</p>
+          </div>
+        </div>
+
+        <div class="event-card event-party" data-reveal data-delay="560">
+          <div class="event-card-inner">
+            <div class="event-particles" data-color="ruby"></div>
+            <span class="event-emoji">🎉</span>
+            <h3 class="event-title">Festa / Outro</h3>
+            <p class="event-desc">Para qualquer celebração que precise de um link bonito e objetivo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section creator-section" id="criar">
+    <div class="container-wide">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Crie agora</span>
+        <h2 class="section-title">Monte seu convite<br><em>do seu jeito</em></h2>
+      </div>
+
+      <div class="creator-layout">
+        <div class="creator-form" data-reveal>
+          <div class="form-block">
+            <div class="form-block-label">Tipo de evento</div>
+            <div class="evt-grid" id="evtGrid">
+              <button class="evt-btn active" data-val="wed" type="button">💍 Casamento</button>
+              <button class="evt-btn" data-val="bday" type="button">🎂 Aniversário</button>
+              <button class="evt-btn" data-val="cha" type="button">👶 Chá Revelação</button>
+              <button class="evt-btn" data-val="grad" type="button">🎓 Formatura</button>
+              <button class="evt-btn" data-val="corp" type="button">💼 Corporativo</button>
+              <button class="evt-btn" data-val="baby" type="button">🍼 Chá de Bebê</button>
+              <button class="evt-btn" data-val="relig" type="button">✨ Cerimônia</button>
+              <button class="evt-btn" data-val="party" type="button">🎉 Festa / Outro</button>
+              <button class="evt-btn evt-btn-custom" data-val="custom" type="button">✍ Outro tipo</button>
+            </div>
+
+            <div class="form-field custom-event-field hidden" id="customEventField">
+              <label>Digite o tipo do evento</label>
+              <input type="text" id="fTipoPersonalizado" placeholder="Ex: Bodas de Prata, Jantar Beneficente, Workshop de Beleza">
+            </div>
+          </div>
+
+          <div class="form-block">
+            <div class="form-block-label">Modelo de convite</div>
+            <div class="model-browser" aria-label="Navegar modelos de convite">
+              <div class="model-filter-tabs" id="modelFilterTabs" role="tablist" aria-label="Filtrar modelos">
+                <button class="model-filter-btn active" data-model-filter="all" type="button">Todos</button>
+                <button class="model-filter-btn" data-model-filter="classic" type="button">Clássicos</button>
+                <button class="model-filter-btn" data-model-filter="romantic" type="button">Românticos</button>
+                <button class="model-filter-btn" data-model-filter="party" type="button">Festas</button>
+                <button class="model-filter-btn" data-model-filter="kids" type="button">Infantil</button>
+                <button class="model-filter-btn" data-model-filter="corporate" type="button">Corporativo</button>
+                <button class="model-filter-btn" data-model-filter="different" type="button">Diferentes</button>
+              </div>
+
+              <div class="model-scroll-actions">
+                <span class="model-count" id="modelCount">22 modelos</span>
+                <button class="model-scroll-btn" data-model-scroll="prev" type="button" aria-label="Modelos anteriores">‹</button>
+                <button class="model-scroll-btn" data-model-scroll="next" type="button" aria-label="Próximos modelos">›</button>
+              </div>
+            </div>
+            <div class="model-mode-grid invite-model-scroll" id="templateModeGrid" aria-label="Modelos de convite">
+              <button class="model-mode-card free active" data-mode="free" data-model-category="classic corporate" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="free-template-preview model-template-thumb">
+                  <span class="free-template-kicker">Simples e direto</span>
+                  <strong class="free-template-title">Convite Essencial</strong>
+                  <span class="free-template-meta">Modelo gratuito</span>
+                </div>
+                <strong>Convite Essencial</strong>
+                <span>Layout limpo, rápido de montar e pronto para compartilhar.</span>
+              </button>
+
+              <button class="model-mode-card standard" data-mode="standard" data-theme="champagne" data-model-category="classic romantic" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="standard-template-thumb model-thumb-champagne">
+                  <span class="premium-thumb-kicker">Clássico</span>
+                  <strong class="premium-thumb-title">Champanhe</strong>
+                  <span class="premium-thumb-meta">Dourado claro</span>
+                </div>
+                <strong>Modelo Champanhe</strong>
+                <span>Visual claro e elegante para celebrações tradicionais.</span>
+              </button>
+
+              <button class="model-mode-card standard" data-mode="standard" data-theme="sapphire" data-model-category="classic corporate party" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="standard-template-thumb model-thumb-sapphire">
+                  <span class="premium-thumb-kicker">Moderno</span>
+                  <strong class="premium-thumb-title">Safira</strong>
+                  <span class="premium-thumb-meta">Azul profundo</span>
+                </div>
+                <strong>Modelo Safira</strong>
+                <span>Tom sofisticado para formaturas, eventos e festas noturnas.</span>
+              </button>
+
+              <button class="model-mode-card standard" data-mode="standard" data-theme="garden" data-model-category="romantic different" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="standard-template-thumb model-thumb-garden">
+                  <span class="premium-thumb-kicker">Natural</span>
+                  <strong class="premium-thumb-title">Jardim</strong>
+                  <span class="premium-thumb-meta">Verde suave</span>
+                </div>
+                <strong>Modelo Jardim</strong>
+                <span>Leve e acolhedor para encontros ao ar livre e família.</span>
+              </button>
+
+              <button class="model-mode-card standard" data-mode="standard" data-theme="ruby" data-model-category="romantic party" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="standard-template-thumb model-thumb-ruby">
+                  <span class="premium-thumb-kicker">Marcante</span>
+                  <strong class="premium-thumb-title">Rubi</strong>
+                  <span class="premium-thumb-meta">Vermelho elegante</span>
+                </div>
+                <strong>Modelo Rubi</strong>
+                <span>Presença quente para aniversários, festas e celebrações.</span>
+              </button>
+
+              <button class="model-mode-card standard" data-mode="standard" data-theme="midnight" data-model-category="classic corporate party" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="standard-template-thumb model-thumb-midnight">
+                  <span class="premium-thumb-kicker">Noturno</span>
+                  <strong class="premium-thumb-title">Noite</strong>
+                  <span class="premium-thumb-meta">Escuro e limpo</span>
+                </div>
+                <strong>Modelo Noite</strong>
+                <span>Fundo escuro com contraste alto para convites objetivos.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="noir-celebration" data-model-category="classic party" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-noir">
+                  <span class="premium-thumb-kicker">Luxo clássico</span>
+                  <strong class="premium-thumb-title">Noir Celebration</strong>
+                  <span class="premium-thumb-meta">Preto e dourado</span>
+                </div>
+                <strong>Noir Celebration</strong>
+                <span>Ideal para aniversários, bodas e eventos elegantes.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="blush-floral" data-model-category="romantic classic" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-blush">
+                  <span class="premium-thumb-kicker">Romântico</span>
+                  <strong class="premium-thumb-title">Blush Floral</strong>
+                  <span class="premium-thumb-meta">Rosa e dourado</span>
+                </div>
+                <strong>Blush Floral</strong>
+                <span>Perfeito para 15 anos, noivados e chás delicados.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="baby-dream" data-model-category="kids romantic" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-baby">
+                  <span class="premium-thumb-kicker">Fofo e leve</span>
+                  <strong class="premium-thumb-title">Baby Dream</strong>
+                  <span class="premium-thumb-meta">Azul e rosa suave</span>
+                </div>
+                <strong>Baby Dream</strong>
+                <span>Inspirado em chá revelação e chá de bebê.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="classic-vows" data-model-category="classic romantic" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-vows">
+                  <span class="premium-thumb-kicker">Cerimônia</span>
+                  <strong class="premium-thumb-title">Classic Vows</strong>
+                  <span class="premium-thumb-meta">Marfim e folhagem</span>
+                </div>
+                <strong>Classic Vows</strong>
+                <span>Um layout refinado para casamentos e celebrações formais.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="emerald-garden" data-model-category="romantic classic different" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-emerald">
+                  <span class="premium-thumb-kicker">Sofisticado</span>
+                  <strong class="premium-thumb-title">Emerald Garden</strong>
+                  <span class="premium-thumb-meta">Verde escuro</span>
+                </div>
+                <strong>Emerald Garden</strong>
+                <span>Combina com casamento ao ar livre, jantares e eventos especiais.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="sunset-coast" data-model-category="party romantic different" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-sunset">
+                  <span class="premium-thumb-kicker">Litorâneo</span>
+                  <strong class="premium-thumb-title">Sunset Coast</strong>
+                  <span class="premium-thumb-meta">Pôr do sol e praia</span>
+                </div>
+                <strong>Sunset Coast</strong>
+                <span>Para casamentos na praia, pool party e encontros ao entardecer.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="hero-party" data-model-category="kids party" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-hero">
+                  <span class="premium-thumb-kicker">Infantil</span>
+                  <strong class="premium-thumb-title">Hero Party</strong>
+                  <span class="premium-thumb-meta">Azul vibrante</span>
+                </div>
+                <strong>Hero Party</strong>
+                <span>Visual divertido para aniversários infantis e festas temáticas.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="midnight-halloween" data-model-category="party different" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-halloween">
+                  <span class="premium-thumb-kicker">Temático</span>
+                  <strong class="premium-thumb-title">Midnight Halloween</strong>
+                  <span class="premium-thumb-meta">Roxo e laranja</span>
+                </div>
+                <strong>Midnight Halloween</strong>
+                <span>Para festas temáticas, baladas e convites de identidade marcante.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="velvet-gala" data-model-category="classic party different" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-velvet">
+                  <span class="premium-thumb-kicker">Gala</span>
+                  <strong class="premium-thumb-title">Velvet Gala</strong>
+                  <span class="premium-thumb-meta">Vinho e dourado</span>
+                </div>
+                <strong>Velvet Gala</strong>
+                <span>Clima de baile, jantar formal e celebrações de alto impacto.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="pearl-minimal" data-model-category="classic corporate" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-pearl">
+                  <span class="premium-thumb-kicker">Editorial</span>
+                  <strong class="premium-thumb-title">Pearl Minimal</strong>
+                  <span class="premium-thumb-meta">Pérola e preto</span>
+                </div>
+                <strong>Pearl Minimal</strong>
+                <span>Minimalista, limpo e elegante para eventos formais.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="tropical-luxe" data-model-category="party romantic different" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-tropical">
+                  <span class="premium-thumb-kicker">Tropical</span>
+                  <strong class="premium-thumb-title">Tropical Luxe</strong>
+                  <span class="premium-thumb-meta">Folhagens nobres</span>
+                </div>
+                <strong>Tropical Luxe</strong>
+                <span>Para praia, jardim, sunset e eventos ao ar livre.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="celestial-night" data-model-category="party different" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-celestial">
+                  <span class="premium-thumb-kicker">Celestial</span>
+                  <strong class="premium-thumb-title">Celestial Night</strong>
+                  <span class="premium-thumb-meta">Azul estelar</span>
+                </div>
+                <strong>Celestial Night</strong>
+                <span>Uma noite sofisticada com brilho discreto e moderno.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="boho-terracotta" data-model-category="romantic different" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-boho">
+                  <span class="premium-thumb-kicker">Boho chic</span>
+                  <strong class="premium-thumb-title">Boho Terracotta</strong>
+                  <span class="premium-thumb-meta">Terracota suave</span>
+                </div>
+                <strong>Boho Terracotta</strong>
+                <span>Textura artesanal para encontros afetivos e cerimônias intimistas.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="crystal-soiree" data-model-category="classic party corporate" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-crystal">
+                  <span class="premium-thumb-kicker">Cristal</span>
+                  <strong class="premium-thumb-title">Crystal Soiree</strong>
+                  <span class="premium-thumb-meta">Prata e brilho</span>
+                </div>
+                <strong>Crystal Soiree</strong>
+                <span>Recepção elegante com aparência limpa e luminosa.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="neon-lounge" data-model-category="party different" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-neon">
+                  <span class="premium-thumb-kicker">Urbano</span>
+                  <strong class="premium-thumb-title">Neon Lounge</strong>
+                  <span class="premium-thumb-meta">Neon sofisticado</span>
+                </div>
+                <strong>Neon Lounge</strong>
+                <span>Para baladas, festas modernas e eventos com presença visual.</span>
+              </button>
+
+              <button class="model-mode-card premium" data-mode="premium" data-template="atelier-bloom" data-model-category="romantic classic different" type="button">
+                <span class="model-mode-badge">Grátis</span>
+                <div class="premium-template-thumb thumb-atelier">
+                  <span class="premium-thumb-kicker">Artístico</span>
+                  <strong class="premium-thumb-title">Atelier Bloom</strong>
+                  <span class="premium-thumb-meta">Flores autorais</span>
+                </div>
+                <strong>Atelier Bloom</strong>
+                <span>Romântico e diferenciado, com visual de papelaria premium.</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-block">
+            <div class="form-block-label">Dados do evento</div>
+
+            <div class="form-field">
+              <label>Nome do evento <span class="optional">(opcional)</span></label>
+              <input type="text" id="fNomeEvento" placeholder="Ex: Casamento de Ana & Carlos">
+            </div>
+
+            <div class="form-field">
+              <label>Nome do responsável <span class="optional">(opcional)</span></label>
+              <input type="text" id="fResponsavel" placeholder="Ex: Família Silva / João e Maria">
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label>Data <span class="optional">(opcional)</span></label>
+                <input type="date" id="fData">
+              </div>
+
+              <div class="form-field">
+                <label>Horário <span class="optional">(opcional)</span></label>
+                <input type="time" id="fHorario">
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label>Local <span class="optional">(opcional)</span></label>
+              <input
+                type="text"
+                id="fLocal"
+                name="eventLocation"
+                placeholder="Ex: Buffet Villa Rosa, São Paulo"
+                autocomplete="off"
+                autocorrect="off"
+                autocapitalize="off"
+                spellcheck="false"
+                readonly
+                data-form-type="other"
+                data-lpignore="true"
+                data-1p-ignore="true"
+              >
+            </div>
+
+            <div class="form-field">
+              <label>Detalhes extras <span class="optional">(opcional)</span></label>
+              <textarea id="fExtras" placeholder="Dress code, observações, presentes, pedidos especiais..."></textarea>
+            </div>
+
+            <div class="form-field">
+              <label>Imagem do convite <span class="optional">(opcional)</span></label>
+              <div class="upload-area" id="uploadArea">
+                <input type="file" id="fImagem" accept="image/*" hidden>
+
+                <div class="upload-placeholder" id="uploadPlaceholder">
+                  <div class="upload-icon">🖼</div>
+                  <div class="upload-text">Clique ou arraste uma imagem</div>
+                  <div class="upload-hint">Foto, arte do Canva ou qualquer imagem - JPG, PNG, WEBP</div>
+                </div>
+
+                <div class="upload-preview" id="uploadPreview">
+                  <img id="uploadPreviewImg" src="" alt="Preview">
+                  <button class="upload-remove" id="uploadRemove" type="button">✕ Remover</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="auth-gate-banner" id="authGateBanner">
+            <span class="auth-gate-banner-icon">✦</span>
+            <span>Para criar e compartilhar convites, faça login ou crie uma conta gratuita.</span>
+            <button class="auth-gate-banner-btn" id="authGateBtn" type="button">Entrar</button>
+          </div>
+
+          <button class="btn-gold btn-generate" id="genBtn" type="button">
+            <span class="btn-generate-icon">✦</span>
+            <span class="btn-generate-text">Montar convite</span>
+            <span class="btn-generate-loader" id="genLoader"></span>
+          </button>
+        </div>
+
+        <div class="creator-preview" data-reveal data-delay="150">
+          <div class="preview-stage-head">
+            <span class="preview-stage-tag">Template final</span>
+            <p class="preview-stage-copy">Ao trocar o modelo ou preencher os campos, o protótipo do celular é atualizado em tempo real.</p>
+          </div>
+
+          <div class="preview-phone">
+            <div class="preview-phone-notch"></div>
+
+            <div class="preview-phone-screen" id="phoneScreen">
+              <div class="preview-empty" id="previewEmpty">
+                <div class="preview-empty-icon">✦</div>
+                <p>Preencha os dados ao lado para montar o convite. Campos vazios não aparecem no resultado.</p>
+              </div>
+
+              <div class="preview-loading" id="previewLoading">
+                <div class="preview-loading-ring"></div>
+                <p>Montando o layout<br>do seu convite...</p>
+              </div>
+
+              <div class="preview-invite" id="previewInvite">
+                <div class="inv-shimmer" id="invShimmer"></div>
+                <div class="inv-particles" id="invParticles"></div>
+                <div class="inv-corner tl" id="iCTL"></div>
+                <div class="inv-corner tr" id="iCTR"></div>
+                <div class="inv-corner bl" id="iCBL"></div>
+                <div class="inv-corner br" id="iCBR"></div>
+                <div class="inv-content" id="invContent"></div>
+              </div>
+            </div>
+
+            <div class="preview-phone-bar"></div>
+          </div>
+
+          <div class="link-box" id="linkBox">
+            <div class="link-box-header">
+              <div>
+                <span class="link-kicker">Compartilhamento</span>
+                <h3 class="link-title">Link do convite pronto</h3>
+              </div>
+
+              <div class="link-box-badges">
+                <span class="link-status-badge" id="linkStatusBadge">Modelo grátis</span>
+                <button class="link-copy" id="linkCopy" type="button">Copiar</button>
+              </div>
+            </div>
+
+            <div class="link-box-inner">
+              <div class="link-icon">🔗</div>
+              <a class="link-url" id="linkUrl" href="#" target="_blank" rel="noreferrer noopener">convitedigital.app/c/---</a>
+            </div>
+
+            <div class="premium-payment-box" id="premiumPaymentBox">
+              <div class="premium-payment-head">
+                <div>
+                  <span class="premium-payment-kicker">Pagamento do modelo</span>
+                  <h4 class="premium-payment-title">Libere o compartilhamento deste modelo</h4>
+                </div>
+                <span class="premium-payment-price" id="paymentPriceLabel">R$ 9,99</span>
+              </div>
+
+              <div class="premium-payment-qr-wrap">
+                <div style="text-align:center;flex-shrink:0">
+                  <img class="premium-payment-qr" id="premiumQrImage" alt="QR Code PIX" style="display:none;width:160px;height:160px">
+                  <div id="premiumQrPlaceholder" style="width:160px;height:160px;background:#1a1a1a;border-radius:12px;display:flex;align-items:center;justify-content:center;opacity:.4;flex-direction:column;gap:.5rem">
+                    <span style="font-size:2rem">⬛</span>
+                    <span style="font-size:.65rem;opacity:.7">QR Code PIX</span>
+                  </div>
+                </div>
+
+                <div class="premium-payment-instructions">
+                  <div class="premium-payment-line">
+                    <span>Modelo</span>
+                    <strong id="premiumPaymentModelName">—</strong>
+                  </div>
+                  <div class="premium-payment-line">
+                    <span>Valor</span>
+                    <strong id="premiumPixKey">—</strong>
+                  </div>
+
+                  <div style="margin-top:.75rem">
+                    <p style="font-size:.72rem;opacity:.5;margin-bottom:.35rem;letter-spacing:.05em;text-transform:uppercase">PIX Copia e Cola</p>
+                    <div style="display:flex;gap:.5rem;align-items:flex-start">
+                      <code id="premiumPixCode" style="font-size:.62rem;word-break:break-all;opacity:.6;flex:1;line-height:1.5">Clique em "Pagar com PIX" para gerar</code>
+                      <button class="btn-ghost" id="copyPixBtn" type="button" style="flex-shrink:0;padding:.4rem .75rem;font-size:.75rem;display:none">Copiar</button>
+                    </div>
+                  </div>
+
+                  <button class="btn-gold premium-pay-btn" id="simulatePaymentBtn" type="button" style="margin-top:1rem;width:100%">Pagar com PIX</button>
+                </div>
+              </div>
+
+              <p class="premium-payment-note" id="premiumPaymentNote">Clique em <strong>Pagar com PIX</strong> para gerar o QR Code e o código PIX. O link será liberado automaticamente após o pagamento.</p>
+            </div>
+
+            <button class="btn-gold link-share" id="shareBtn" type="button">Compartilhar link do convite</button>
+            <button class="btn-ghost link-share link-save" id="saveInviteBtn" type="button">Salvar convite</button>
+
+            <div class="link-aux-actions">
+              <button class="btn-ghost btn-preview" id="previewBtn" type="button">👁 Ver como convidado</button>
+              <button class="btn-ghost btn-panel" id="panelBtn" type="button">📋 Painel de convidados</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section my-invites-section" id="meus-convites">
+    <div class="container-wide">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Histórico</span>
+        <h2 class="section-title">Todos os seus<br><em>convites digitais</em></h2>
+      </div>
+
+      <div class="my-invites-shell" data-reveal data-delay="100">
+        <div class="my-invites-head">
+          <div>
+            <span class="my-invites-kicker">Sua conta</span>
+            <h3 class="my-invites-title">Lista de convites já gerados</h3>
+            <p class="my-invites-copy" id="historySummary">Entre na sua conta para visualizar os convites criados e reabrir qualquer um deles no criador.</p>
+          </div>
+
+          <button class="btn-gold my-invites-auth-btn" id="historyAuthBtn" type="button">Entrar para ver meus convites</button>
+        </div>
+
+        <div class="history-grid" id="historyGrid"></div>
+
+        <div class="history-empty" id="historyEmpty">
+          <div class="history-empty-icon">📁</div>
+          <h4>Nenhum convite salvo ainda</h4>
+          <p>Assim que você montar um convite, ele aparecerá aqui com status, modelo e atalho para reabrir.</p>
+          <a href="#criar" class="btn-ghost history-empty-cta">Criar um convite agora</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section pricing" id="precos">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Planos</span>
+        <h2 class="section-title">Simples e transparente</h2>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card" data-reveal data-delay="0">
+          <div class="pricing-card-top">
+            <div class="pricing-name">Modelo grátis</div>
+            <div class="pricing-price">R$ 0</div>
+            <div class="pricing-period">1 layout simples</div>
+          </div>
+
+          <ul class="pricing-features">
+            <li>✓ Um template essencial e limpo</li>
+            <li>✓ Link liberado na hora</li>
+            <li>✓ RSVP dos convidados</li>
+            <li>✓ Painel com respostas</li>
+            <li>✓ Histórico salvo na conta</li>
+            <li class="disabled">✕ Sem personalização extra de layout</li>
+            <li class="disabled">✕ Sem galeria premium</li>
+          </ul>
+
+          <a href="#criar" class="btn-ghost btn-full">Usar modelo grátis</a>
+        </div>
+
+        <div class="pricing-card pricing-featured" data-reveal data-delay="100">
+          <div class="pricing-badge">Mais popular</div>
+          <div class="pricing-card-top">
+            <div class="pricing-name">Modelo padrão</div>
+            <div class="pricing-price">R$ 4,99</div>
+            <div class="pricing-period">por convite</div>
+          </div>
+
+          <ul class="pricing-features">
+            <li>✓ Escolha de cores para o convite</li>
+            <li>✓ Pagamento unitário via PIX</li>
+            <li>✓ Compartilhamento liberado após pagamento</li>
+            <li>✓ RSVP dos convidados</li>
+            <li>✓ Painel com respostas</li>
+            <li>✓ Histórico salvo na conta</li>
+            <li>✓ Mais presença visual que o grátis</li>
+          </ul>
+
+          <a href="#criar" class="btn-gold btn-full">Usar modelo padrão</a>
+        </div>
+
+        <div class="pricing-card" data-reveal data-delay="200">
+          <div class="pricing-card-top">
+            <div class="pricing-name">Modelo premium</div>
+            <div class="pricing-price">R$ 9,99</div>
+            <div class="pricing-period">por template</div>
+          </div>
+
+          <ul class="pricing-features">
+            <li>✓ Templates mais elegantes e temáticos</li>
+            <li>✓ Pagamento unitário via PIX</li>
+            <li>✓ Compartilhamento liberado após pagamento</li>
+            <li>✓ RSVP + lista de confirmados</li>
+            <li>✓ Histórico salvo na conta</li>
+            <li>✓ Reabertura do convite no criador</li>
+          </ul>
+
+          <a href="#criar" class="btn-ghost btn-full">Escolher modelo premium</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <span class="nav-logo-gem">✦</span>
+            <span class="nav-logo-text">Convite Digital</span>
+          </div>
+          <p class="footer-tagline">Convites digitais elegantes,<br>prontos para compartilhar.</p>
+        </div>
+
+        <div class="footer-links-group">
+          <div class="footer-col">
+            <div class="footer-col-title">Produto</div>
+            <a href="#como-funciona">Como funciona</a>
+            <a href="#eventos">Tipos de evento</a>
+            <a href="#meus-convites">Meus convites</a>
+            <a href="#precos">Preços</a>
+            <a href="#criar">Criar convite</a>
+          </div>
+
+          <div class="footer-col">
+            <div class="footer-col-title">Suporte</div>
+            <a href="#">Central de ajuda</a>
+            <a href="#">Contato</a>
+            <a href="#">WhatsApp</a>
+          </div>
+
+          <div class="footer-col">
+            <div class="footer-col-title">Legal</div>
+            <a href="#">Termos de uso</a>
+            <a href="#">Privacidade</a>
+            <a href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Convite Digital - Todos os direitos reservados</p>
+        <p>Feito no Brasil</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="panel-modal" id="panelModal">
+    <div class="panel-overlay" id="panelOverlay"></div>
+    <div class="panel-content">
+      <div class="panel-header">
+        <div class="panel-header-left">
+          <div class="panel-logo">✦</div>
+          <div>
+            <h3 class="panel-title">Painel do Anfitrião</h3>
+            <p class="panel-event-name" id="panelEventName">---</p>
+          </div>
+        </div>
+        <button class="panel-close" id="panelClose" type="button">✕</button>
+      </div>
+
+      <div class="panel-stats">
+        <div class="panel-stat panel-stat-total">
+          <span class="panel-stat-num" id="statTotal">0</span>
+          <span class="panel-stat-label">Respostas</span>
+        </div>
+
+        <div class="panel-stat panel-stat-accept">
+          <span class="panel-stat-num" id="statAccept">0</span>
+          <span class="panel-stat-label">Confirmados ✓</span>
+        </div>
+
+        <div class="panel-stat panel-stat-decline">
+          <span class="panel-stat-num" id="statDecline">0</span>
+          <span class="panel-stat-label">Recusados ✕</span>
+        </div>
+      </div>
+
+      <div class="panel-link-row">
+        <span class="panel-link-label">Link do convite:</span>
+        <a class="panel-link-url" id="panelLinkUrl" href="#" target="_blank" rel="noreferrer noopener">—</a>
+        <button class="panel-link-copy" id="panelLinkCopy" type="button">Copiar</button>
+        <a class="panel-whatsapp" id="panelWhatsapp" href="#" target="_blank" rel="noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Compartilhar
+        </a>
+      </div>
+
+      <div class="panel-filters">
+        <button class="panel-filter active" data-filter="all" type="button">Todos</button>
+        <button class="panel-filter" data-filter="accept" type="button">Confirmados</button>
+        <button class="panel-filter" data-filter="decline" type="button">Recusados</button>
+      </div>
+
+      <div class="panel-empty" id="panelEmpty">
+        <div class="panel-empty-icon">💭</div>
+        <p>Nenhuma resposta ainda.<br>Compartilhe o link do convite.</p>
+      </div>
+
+      <div class="panel-list" id="panelList"></div>
+
+      <div class="panel-footer-note">
+        * As respostas são sincronizadas com sua conta e podem levar alguns instantes para aparecer.
+      </div>
+    </div>
+  </div>
+
+  <div class="guest-modal" id="guestModal">
+    <div class="guest-modal-overlay" id="guestOverlay"></div>
+    <div class="guest-modal-content" id="guestContent">
+      <div class="guest-view" id="guestView">
+        <button class="guest-close" id="guestClose" type="button">✕</button>
+
+        <div class="guest-phone-frame">
+          <div class="guest-phone-notch"></div>
+
+          <div class="guest-phone-screen">
+            <div class="guest-url-bar" id="guestUrlBar">https://convitedigital.app/invite.html?id=abc123</div>
+
+            <div class="guest-invite-wrap" id="guestInviteWrap">
+              <div class="guest-invite-card" id="guestInvCard">
+                <div class="ginv-shimmer" id="gShimmer"></div>
+                <div class="ginv-particles" id="gParticles"></div>
+                <div class="inv-corner tl" id="gCTL"></div>
+                <div class="inv-corner tr" id="gCTR"></div>
+                <div class="inv-corner bl" id="gCBL"></div>
+                <div class="inv-corner br" id="gCBR"></div>
+                <div class="ginv-content" id="gInvContent"></div>
+              </div>
+
+              <div class="guest-rsvp-box" id="rsvpBox">
+                <h4 class="rsvp-title">Você foi convidado! 🎉</h4>
+                <p class="rsvp-sub">Aqui o convidado pode apenas visualizar, aceitar ou recusar este convite.</p>
+                <input class="rsvp-input" id="guestName" placeholder="Seu nome completo" type="text">
+                <p class="rsvp-error" id="guestError"></p>
+
+                <div class="rsvp-btns">
+                  <button class="rsvp-accept" onclick="rsvpRespond('accept')">✓ Confirmar presença</button>
+                  <button class="rsvp-decline" onclick="rsvpRespond('decline')">✕ Não poderei ir</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="guest-response" id="respAccept">
+        <div class="resp-icon">🥂</div>
+        <h3 class="resp-title">Presença confirmada!</h3>
+        <p class="resp-msg"><strong id="acceptName"></strong>, sua resposta foi registrada com sucesso.</p>
+        <button class="btn-ghost" onclick="resetGuest()">Voltar ao convite</button>
+      </div>
+
+      <div class="guest-response" id="respDecline">
+        <div class="resp-icon">💌</div>
+        <h3 class="resp-title">Resposta registrada</h3>
+        <p class="resp-msg"><strong id="declineName"></strong>, o anfitrião foi avisado que você não poderá comparecer.</p>
+        <button class="btn-ghost" onclick="resetGuest()">Voltar ao convite</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="auth-modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="auth-overlay" id="authOverlay"></div>
+    <div class="auth-box">
+      <div class="auth-logo">
+        <span class="nav-logo-gem">✦</span>
+        <span class="nav-logo-text">Convite Digital</span>
+      </div>
+
+      <div class="auth-tabs" id="authTabs">
+        <button class="auth-tab active" data-tab="login" type="button">Entrar</button>
+        <button class="auth-tab" data-tab="register" type="button">Criar conta</button>
+      </div>
+
+      <div class="auth-alert" id="authAlert"></div>
+
+      <div class="auth-panel active" id="panelLogin">
+        <button class="auth-google-btn" id="googleLoginBtn" type="button">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+          </svg>
+          Continuar com Google
+        </button>
+
+        <div class="auth-divider"><span>ou</span></div>
+
+        <div class="auth-field">
+          <label>E-mail</label>
+          <input type="email" id="loginEmail" placeholder="seu@email.com" autocomplete="email">
+        </div>
+
+        <div class="auth-field">
+          <label>Senha</label>
+          <div class="auth-pass-wrap">
+            <input type="password" id="loginPassword" placeholder="Sua senha" autocomplete="current-password">
+            <button class="auth-eye" type="button" data-target="loginPassword">👁</button>
+          </div>
+        </div>
+
+        <button class="auth-forgot" id="forgotPasswordBtn" type="button">Esqueci minha senha</button>
+
+        <button class="auth-submit btn-gold" id="loginSubmitBtn" type="button">
+          <span class="auth-submit-text">Entrar</span>
+          <span class="auth-submit-loader"></span>
+        </button>
+
+        <p class="auth-switch">Não tem conta? <button class="auth-switch-btn" data-tab="register" type="button">Criar conta grátis</button></p>
+      </div>
+
+      <div class="auth-panel" id="panelRegister">
+        <button class="auth-google-btn" id="googleRegisterBtn" type="button">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+          </svg>
+          Continuar com Google
+        </button>
+
+        <div class="auth-divider"><span>ou</span></div>
+
+        <div class="auth-field">
+          <label>Nome completo</label>
+          <input type="text" id="registerName" placeholder="Seu nome" autocomplete="name">
+        </div>
+
+        <div class="auth-field">
+          <label>E-mail</label>
+          <input type="email" id="registerEmail" placeholder="seu@email.com" autocomplete="email">
+        </div>
+
+        <div class="auth-field">
+          <label>Senha</label>
+          <div class="auth-pass-wrap">
+            <input type="password" id="registerPassword" placeholder="Mínimo 6 caracteres" autocomplete="new-password">
+            <button class="auth-eye" type="button" data-target="registerPassword">👁</button>
+          </div>
+        </div>
+
+        <button class="auth-submit btn-gold" id="registerSubmitBtn" type="button">
+          <span class="auth-submit-text">Criar conta</span>
+          <span class="auth-submit-loader"></span>
+        </button>
+
+        <p class="auth-switch">Já tem conta? <button class="auth-switch-btn" data-tab="login" type="button">Entrar</button></p>
+      </div>
+
+      <div class="auth-panel" id="panelForgot">
+        <p class="auth-forgot-desc">Digite seu e-mail e enviaremos um link para redefinir sua senha.</p>
+
+        <div class="auth-field">
+          <label>E-mail</label>
+          <input type="email" id="forgotEmail" placeholder="seu@email.com" autocomplete="email">
+        </div>
+
+        <button class="auth-submit btn-gold" id="forgotSubmitBtn" type="button">
+          <span class="auth-submit-text">Enviar link</span>
+          <span class="auth-submit-loader"></span>
+        </button>
+
+        <button class="auth-back" id="forgotBackBtn" type="button">← Voltar ao login</button>
+      </div>
+
+      <button class="auth-close" id="authClose" aria-label="Fechar">✕</button>
+    </div>
+  </div>
+
+  <script type="module" src="auth-ui.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
